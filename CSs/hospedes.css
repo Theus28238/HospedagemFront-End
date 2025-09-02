@@ -1,0 +1,100 @@
+*{
+    margin: 0%;
+}
+
+body{
+    overflow: hidden;
+}
+
+.page{
+    background-color: #F2EDEB;
+    display: flex;
+}
+
+/* CENTRALIZAÇÃO DE TITULO COM O QUADRADO*/
+
+
+
+/* TITULO PRINCIPAL => BARRA DE CIMA */
+.titulo {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 2px solid #eee;
+}
+
+.titulo h1{
+    color: #5F483E; 
+    font-size: 24px;
+    margin: 0;
+}
+
+/* BOTOES LEGENDAS DE RESERVAS */
+
+.titulo button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nao-reserva{
+    background-color: #E78A8A;
+}
+
+.reservado{
+    background-color: #93FF9C;
+}
+
+.nao-reserva:hover {
+    background-color: #cc6f6f;
+}
+
+.reservado:hover{
+    background-color: #70d870;
+}
+
+
+
+.main{
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    border: solid;
+    border-color: #CCB1A4;
+    width: 88vw;
+    
+    
+}
+
+
+/* BARRA LATERAL => GERAL CORES E TAMANHO */
+.sidebar{
+    width: 220px;
+    height: 98vh;
+    background-color: #43281D;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+/* BARRA LATERAL => LETREIRO*/
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BARRA LATEREAL => ANIMAÇÃO LETREIRO*/
+.sidebar a:hover{
+    background-color: #3b221b;
+}
+
+.sidebar a.active{
+    background-color: #2e1b15;
+}
